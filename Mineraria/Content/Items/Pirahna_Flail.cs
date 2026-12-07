@@ -12,10 +12,10 @@ using ReLogic.Content;
 namespace Mineraria.Content.Items
 {
 	// Example Advanced Flail is a complete adaption of Ball O' Hurt. The Projectile has the complete code needed to customize all aspects of the flail. See ExampleFlail for a simpler example that is less customizable. 
-	public class Pirahna_Flail : ModItem
+	public class Piranha_Flail : ModItem
 	{
-		DisplayName.SetDefault(Pirahna Flail);
-			Tooltip.SetDefault(This Pirahna.);
+		DisplayName.SetDefault(Piranha Flail);
+			Tooltip.SetDefault(This Piranha.);
 
 		public override void SetStaticDefaults() {
 			// This line will make the damage shown in the tooltip twice the actual Item.damage. This multiplier is used to adjust for the dynamic damage capabilities of the projectile.
@@ -33,7 +33,7 @@ namespace Mineraria.Content.Items
 			Item.height = 32; // Hitbox height of the item.
 			Item.damage = 40; // The damage of your flail, this is dynamically adjusted in the projectile code.
 			Item.noUseGraphic = true; // This makes sure the item does not get shown when the player swings his hand
-			Item.shoot = ModContent.ProjectileType<Pirahna_Flail_Projectile>(Pirahna_Flail_Projectile); // The flail projectile
+			Item.shoot = ModContent.ProjectileType<Piranha_Flail_Projectile>(Piranha_Flail_Projectile); // The flail projectile
 			Item.shootSpeed = 12f; // The speed of the projectile measured in pixels per frame.
 			Item.UseSound = SoundID.Item19; // The sound that this item makes when used
 			Item.rare = ItemRarityID.Yellow; // The color of the name of your item
